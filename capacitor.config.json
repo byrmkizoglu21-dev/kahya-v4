@@ -1,0 +1,8 @@
+{
+  "appId": "com.hasmetlim.kahya",
+  "appName": "KÂHYA",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
